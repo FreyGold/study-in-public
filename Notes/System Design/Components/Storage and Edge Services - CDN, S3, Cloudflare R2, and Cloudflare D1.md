@@ -26,7 +26,7 @@
 ### 2. AWS S3 (AWS Buckets)
 * **What it is:** A highly scalable, managed object storage system accessed via HTTP/REST APIs.
 * **How it is built:**
-  * Data is stored as key-value pairs (buckets and keys), not in a POSIX filesystem hierarchy.
+  * Data storage uses key-value pairs (buckets and keys), not a POSIX filesystem hierarchy.
   * Internally partitions data across large clusters of storage nodes.
   * Replicates each object across multiple independent Availability Zones (AZs) for high fault tolerance and durability.
   * Employs separate internal control planes for metadata management (indices, permissions) and data planes for byte streaming.
